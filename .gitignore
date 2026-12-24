@@ -1,0 +1,21 @@
+# Build outputs
+build/
+cmake-build-*/
+*.exe
+*.out
+*.o
+*.obj
+*.pdb
+
+# Runtime binary data (generated at runtime, never commit)
+data/
+*.bin
+*.huf
+
+# IDE / Editor / OS files
+.vscode/
+.idea/
+.vs/
+*.swp
+.DS_Store
+Thumbs.db
