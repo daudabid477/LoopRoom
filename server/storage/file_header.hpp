@@ -5,8 +5,6 @@
 #include <fstream>
 #include <string>
 
-namespace looproom {
-
 const char FILE_MAGIC[4] = {'L', 'O', 'O', 'P'};
 const uint32_t FORMAT_VERSION = 1;
 const uint32_t FILE_HEADER_SIZE = 16; // 4 + 4 + 4 + 4 bytes
@@ -70,5 +68,3 @@ inline std::string read_fixed_str(const char* src, size_t src_size) {
     }
     return std::string(src, len);
 }
-
-} // namespace looproom

@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Tier 2 restart script for Oracle Cloud (OCI) Ubuntu VM
+# Tier 2 restart script for AWS EC2 Ubuntu VM
 # Usage: ALLOWED_ORIGIN=http://<TIER1_PUBLIC_IP> ./restart.sh
 set -e
 pkill -f looproom_server || true

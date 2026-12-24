@@ -6,7 +6,6 @@
 #include <sstream>
 
 using namespace std;
-using namespace looproom;
 
 void test_header_read_write() {
     // Use an in-memory binary stream to test writing and reading the 16-byte header

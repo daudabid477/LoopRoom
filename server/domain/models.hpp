@@ -3,8 +3,6 @@
 #include <array>
 #include <cstdint>
 
-namespace looproom {
-
 // Grid & Fixed Room Constants
 constexpr int GRID_ROWS = 4;   // 0: Kick, 1: Snare, 2: Hi-Hat, 3: Clap
 constexpr int GRID_COLS = 16;  // 16 steps (one 4/4 bar)
@@ -82,5 +80,3 @@ struct ConfigRecord {
     uint32_t max_room_users = 35;     // 4B
     uint8_t allow_signups = 1;        // 1B
 };
-
-} // namespace looproom

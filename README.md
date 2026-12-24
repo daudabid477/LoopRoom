@@ -8,9 +8,9 @@ A live collaborative multi-user 4/4 drum step sequencer built in **C++17** (back
 
 ---
 
-## Live Deployment (Two-Tier on Oracle Cloud Always Free)
-* **Tier 1 (Frontend VM — Nginx, Port 80):** `http://<TIER1_PUBLIC_IP>` *(update on Day 3)*
-* **Tier 2 (Backend VM — C++17 Server, Port 8080):** `http://<TIER2_PUBLIC_IP>:8080` *(update on Day 3)*
+## Live Deployment (Two-Tier on AWS EC2 Free Tier)
+* **Tier 1 (Frontend EC2 — Nginx, Port 80):** `http://<TIER1_PUBLIC_IP>` *(update on Day 3)*
+* **Tier 2 (Backend EC2 — C++17 Server, Port 8080):** `http://<TIER2_PUBLIC_IP>:8080` *(update on Day 3)*
 
 ---
 
@@ -39,9 +39,9 @@ Run C++ concurrent load test:
 ./build/load_test 127.0.0.1 8080 35
 ```
 
-### Oracle Cloud (OCI) Two-Tier Deployment
-* **Tier 1 VM (Nginx):** Copy `client/` to `/var/www/html`, allow TCP port `80` in OCI VCN Security List + Ubuntu `iptables`.
-* **Tier 2 VM (C++ Server):** Build directly on the VM (`cmake -S . -B build && cmake --build build`), allow TCP port `8080` in OCI VCN Security List + Ubuntu `iptables`, and start with:
+### AWS EC2 Two-Tier Deployment
+* **Tier 1 EC2 (Nginx):** Copy `client/` to `/var/www/html`, allow inbound TCP port `80` in the EC2 Security Group.
+* **Tier 2 EC2 (C++ Server):** Build directly on the VM (`cmake -S . -B build && cmake --build build`), allow inbound TCP port `8080` in the EC2 Security Group, and start with:
   ```bash
   ALLOWED_ORIGIN=http://<TIER1_PUBLIC_IP> ./restart.sh
   ```

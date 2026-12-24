@@ -40,7 +40,7 @@ void handleHealth(const httplib::Request&, httplib::Response& res) {
     json reply;
     reply["status"] = "ok";
     reply["service"] = "looproom";
-    reply["fixed_rooms"] = looproom::NUM_FIXED_ROOMS;
+    reply["fixed_rooms"] = NUM_FIXED_ROOMS;
 
     res.set_content(reply.dump(), "application/json");
 }
